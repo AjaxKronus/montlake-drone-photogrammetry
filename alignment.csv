@@ -1,0 +1,3 @@
+Group,Points,East RMSE (m),North RMSE (m),Vertical RMSE (m)
+Control,4,0.202,0.253,0.079
+Check,2,0.611,0.199,1.277
